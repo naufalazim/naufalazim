@@ -2,12 +2,6 @@
 
 ### < Naufal Azim. /> 
 I'm software engineer at one of the big 4. Ex-software engineer at bank. Focus in finance industry because i love money? Haha
-- Java
-- Typescript (Ts)
-- Javascript
-- Guidewire Platform (PolicyCenter)
-- API Integration
-- Focus on improve my skills using AI tools (become AI solution engineer!)
 - Contact me: **naufal.azim@outlook.com**
 
 ### 🚀 Programming & Frameworks
