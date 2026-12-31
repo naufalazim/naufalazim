@@ -1,7 +1,7 @@
 <h1 align="left">Hello <img src="https://github.com/naufalazim/naufalazim/blob/main/patrick.gif" width="100px" height="60px"></h1>
 
 ### < Naufal Azim. /> 
-I'm software engineer at one of the big 4. Ex-software engineer at bank. Focus in finance industry because i love money.
+I'm software engineer at one of the big 4. Ex-software engineer at bank. Focus in finance industry because i love money? Haha
 - Java
 - Typescript (Ts)
 - Javascript
